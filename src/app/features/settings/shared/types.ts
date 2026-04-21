@@ -1,0 +1,1 @@
+export type PlatformSettingsFormState = typeof defaultPlatformSettings & Record<string, any>;
